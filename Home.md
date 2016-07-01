@@ -1,1 +1,1 @@
-Welcome to the FreshMail wiki!
+[Freshmail](https://freshmail.com/) is a comprehensive tool for handling of e-mail marketing. Thanks to FreshMail module you can synchronize the built-in newsletter subscribers from Magento with your FreshMail account.
